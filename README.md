@@ -110,5 +110,3 @@ export const dados = {
 Este é um projeto pessoal, mas sugestões e melhorias são sempre bem-vindas. Sinta-se à vontade para abrir uma *issue* ou enviar um *pull request*.
 
 ---
-
-Feito com ❤️ por **[Seu Nome Aqui]**
